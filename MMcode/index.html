@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdf9e2">
+  <meta name="description" content="A pause worth taking. Specialty coffee, considered slowly, at BREW BETWEEN.">
+  <title>BREW BETWEEN — A Pause Worth Taking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Brew Between home">BREW <span>BETWEEN</span><i aria-hidden="true">.</i></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#concept">Concept</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+      <button class="language-toggle" type="button" aria-label="Switch to Arabic">العربية</button>
+    </nav>
+    <button class="header-visit order-open" type="button" aria-haspopup="dialog">Your order <span class="order-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>WELCOME TO BREW BETWEEN</span><span>JADARA UNIVERSITY</span></div>
+      <div class="hero-heading-wrap">
+        <p class="hero-kicker">A Pause Worth Taking.</p>
+        <h1 id="hero-title">BREW<br><em>BETWEEN</em><span class="hero-period">.</span></h1>
+        <p class="hero-slogan">A Pause Worth Taking.</p>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p>Welcome to BREW BETWEEN at Jadara University. Your little pause between classes, with coffee worth slowing down for.</p>
+          <a class="button button-dark" href="#menu">View the menu <span aria-hidden="true">↘</span></a>
+        </div>
+        <figure class="hero-image image-frame">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="Freshly poured coffee in a sunlit specialty café" fetchpriority="high">
+          <figcaption><span>01 / 04</span><span>THE DAILY RITUAL</span></figcaption>
+        </figure>
+        <p class="hero-side-note">MADE FOR SLOWER<br>IN-BETWEEN MOMENTS <span aria-hidden="true">✳</span></p>
+      </div>
+      <a class="scroll-cue" href="#menu"><span class="scroll-line"></span> GO STRAIGHT TO THE MENU</a>
+    </section>
+
+    <section class="menu section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="section-meta"><span>01 — THE GOOD STUFF</span><span>MADE WITH CARE, NEVER IN A HURRY</span></div>
+      <div class="menu-heading">
+        <div><p class="eyebrow">A CUP FOR THIS MOMENT</p><h2 id="menu-title">The <em>menu.</em></h2></div>
+        <p class="menu-intro">Good beans, good people, and just enough time to taste the difference.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter drinks by category">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything <span>25</span></button>
+          <button class="filter-button" type="button" data-filter="hot" aria-pressed="false">Hot coffee</button>
+          <button class="filter-button" type="button" data-filter="iced" aria-pressed="false">Iced</button>
+          <button class="filter-button" type="button" data-filter="signature" aria-pressed="false">House signatures</button>
+          <button class="filter-button" type="button" data-filter="tea" aria-pressed="false">Tea &amp; more</button>
+          <button class="filter-button" type="button" data-filter="bakery" aria-pressed="false">Bakery</button>
+          <button class="filter-button" type="button" data-filter="food" aria-pressed="false">Light bites</button>
+        </div>
+        <p class="menu-note">OAT MILK + JOD 0.40 <span aria-hidden="true">✳</span> ALWAYS AN OPTION</p>
+      </div>
+      <div class="menu-grid" aria-live="polite">
+        <article class="menu-item" data-category="hot" data-product="flat-white"><div class="drink-top"><span class="drink-number">01</span><span class="drink-tag">THE CLASSIC</span></div><h3>Flat white</h3><p>Velvety microfoam, double espresso, no fuss.</p><div class="drink-bottom"><span>HOT · 6 OZ</span><span class="price">JOD 2.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="slow-pour"><div class="drink-top"><span class="drink-number">02</span><span class="drink-tag">SLOW MORNING</span></div><h3>Slow pour</h3><p>Single-origin, hand-poured, notes of stone fruit.</p><div class="drink-bottom"><span>HOT · 10 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="signature" data-product="vanilla-cloud"><div class="drink-top"><span class="drink-number">03</span><span class="drink-tag">HOUSE FAVOURITE</span></div><h3>Vanilla cloud</h3><p>Our espresso, vanilla bean, and a soft cap of cream.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 3.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="iced" data-product="cold-brew"><div class="drink-top"><span class="drink-number">04</span><span class="drink-tag">AFTERNOON RESET</span></div><h3>Cold brew</h3><p>Patiently steeped for 18 hours. Bright, never bitter.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="iced" data-product="maple-shaker"><div class="drink-top"><span class="drink-number">05</span><span class="drink-tag">A LITTLE TWIST</span></div><h3>Maple shaker</h3><p>Shaken espresso, real maple, and a little oat milk.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 3.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="signature" data-product="rose-mocha"><div class="drink-top"><span class="drink-number">06</span><span class="drink-tag">JUST BECAUSE</span></div><h3>Rose mocha</h3><p>Dark chocolate, espresso, and a whisper of rose.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 3.25</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="cortado"><div class="drink-top"><span class="drink-number">07</span><span class="drink-tag">SHORT &amp; SWEET</span></div><h3>Cortado</h3><p>Espresso with a little steamed milk, just right.</p><div class="drink-bottom"><span>HOT · 4 OZ</span><span class="price">JOD 2.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="bakery" data-product="brownie"><div class="drink-top"><span class="drink-number">08</span><span class="drink-tag">A LITTLE TREAT</span></div><h3>Brownie</h3><p>A soft chocolate brownie, baked fresh each morning.</p><div class="drink-bottom"><span>SWEET · 1 PIECE</span><span class="price">JOD 1.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="americano"><div class="drink-top"><span class="drink-number">09</span><span class="drink-tag">SIMPLE &amp; BOLD</span></div><h3>Americano</h3><p>Double espresso topped with hot water.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 2.25</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="cappuccino"><div class="drink-top"><span class="drink-number">10</span><span class="drink-tag">A SOFT CLASSIC</span></div><h3>Cappuccino</h3><p>Espresso, steamed milk, and a deep layer of foam.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="cafe-latte"><div class="drink-top"><span class="drink-number">11</span><span class="drink-tag">EVERYDAY FAVOURITE</span></div><h3>Café latte</h3><p>Rich espresso balanced with silky steamed milk.</p><div class="drink-bottom"><span>HOT · 10 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="hot" data-product="espresso"><div class="drink-top"><span class="drink-number">12</span><span class="drink-tag">THE LITTLE ONE</span></div><h3>Espresso</h3><p>A short, rich shot of our house blend.</p><div class="drink-bottom"><span>HOT · 2 OZ</span><span class="price">JOD 1.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="iced" data-product="iced-latte"><div class="drink-top"><span class="drink-number">13</span><span class="drink-tag">COOL &amp; CREAMY</span></div><h3>Iced latte</h3><p>Espresso and cold milk over plenty of ice.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="iced" data-product="iced-mocha"><div class="drink-top"><span class="drink-number">14</span><span class="drink-tag">CHOCOLATE BREAK</span></div><h3>Iced mocha</h3><p>Espresso, dark chocolate, and chilled milk.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 3.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="iced" data-product="iced-matcha"><div class="drink-top"><span class="drink-number">15</span><span class="drink-tag">GREEN &amp; BRIGHT</span></div><h3>Iced matcha</h3><p>Whisked matcha, cold milk, and a little calm.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 3.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="tea" data-product="mint-tea"><div class="drink-top"><span class="drink-number">16</span><span class="drink-tag">FRESHLY STEEPED</span></div><h3>Mint tea</h3><p>Fresh mint leaves with a little green tea.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 1.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="tea" data-product="chai-latte"><div class="drink-top"><span class="drink-number">17</span><span class="drink-tag">WARM SPICE</span></div><h3>Chai latte</h3><p>Black tea steeped with warming spices and milk.</p><div class="drink-bottom"><span>HOT · 10 OZ</span><span class="price">JOD 2.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="tea" data-product="matcha-latte"><div class="drink-top"><span class="drink-number">18</span><span class="drink-tag">A GENTLE LIFT</span></div><h3>Matcha latte</h3><p>Japanese green tea whisked smooth with warm milk.</p><div class="drink-bottom"><span>HOT · 10 OZ</span><span class="price">JOD 3.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="tea" data-product="hot-chocolate"><div class="drink-top"><span class="drink-number">19</span><span class="drink-tag">NO COFFEE NEEDED</span></div><h3>Hot chocolate</h3><p>Real cocoa and steamed milk, finished softly.</p><div class="drink-bottom"><span>HOT · 8 OZ</span><span class="price">JOD 2.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="tea" data-product="lemonade"><div class="drink-top"><span class="drink-number">20</span><span class="drink-tag">CITRUS RESET</span></div><h3>Fresh lemonade</h3><p>Fresh lemon, cold water, and just enough sweetness.</p><div class="drink-bottom"><span>COLD · 12 OZ</span><span class="price">JOD 2.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="bakery" data-product="croissant"><div class="drink-top"><span class="drink-number">21</span><span class="drink-tag">BAKED THIS MORNING</span></div><h3>Butter croissant</h3><p>Golden, flaky layers with a soft buttery centre.</p><div class="drink-bottom"><span>BAKERY · 1 PIECE</span><span class="price">JOD 1.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="bakery" data-product="chocolate-cookie"><div class="drink-top"><span class="drink-number">22</span><span class="drink-tag">A SMALL TREAT</span></div><h3>Chocolate cookie</h3><p>Soft-centred, with dark chocolate in every bite.</p><div class="drink-bottom"><span>BAKERY · 1 PIECE</span><span class="price">JOD 1.00</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="bakery" data-product="cinnamon-roll"><div class="drink-top"><span class="drink-number">23</span><span class="drink-tag">WARM FROM THE OVEN</span></div><h3>Cinnamon roll</h3><p>Soft dough, cinnamon sugar, and a light glaze.</p><div class="drink-bottom"><span>BAKERY · 1 PIECE</span><span class="price">JOD 1.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="food" data-product="avocado-toast"><div class="drink-top"><span class="drink-number">24</span><span class="drink-tag">A LITTLE MORE FUEL</span></div><h3>Avocado toast</h3><p>Smashed avocado, lemon, and chilli on sourdough.</p><div class="drink-bottom"><span>LIGHT BITE · 1 SERVING</span><span class="price">JOD 3.50</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+        <article class="menu-item" data-category="food" data-product="grilled-cheese"><div class="drink-top"><span class="drink-number">25</span><span class="drink-tag">COMFORT FOOD</span></div><h3>Grilled cheese</h3><p>Toasted sourdough with melted cheese, served warm.</p><div class="drink-bottom"><span>LIGHT BITE · 1 SERVING</span><span class="price">JOD 3.75</span></div><button class="add-to-order" type="button">Add to order <span aria-hidden="true">+</span></button><span class="add-feedback" role="status" hidden></span></article>
+      </div>
+      <div class="menu-footnote"><span>PLANT-BASED MILK AVAILABLE</span><span>ORDER AHEAD · PICKUP 10+ MINUTES LATER</span></div>
+    </section>
+
+    <section class="order-story section-pad" id="how-to-order" aria-labelledby="order-story-title">
+      <div class="section-meta"><span>02 — YOUR COFFEE, TO GO</span><span>THOUGHTFULLY MADE AT JADARA</span></div>
+      <div class="order-story-layout">
+        <div class="cup-display" aria-label="Our burgundy and cream BREW BETWEEN takeaway cup">
+          <div class="brand-cup" aria-hidden="true">
+            <span class="cup-lid"></span>
+            <span class="cup-body"><span class="cup-sleeve"><b>BREW</b><em>BETWEEN</em><i>✳</i></span></span>
+            <span class="cup-base"></span>
+          </div>
+          <span class="cup-caption">MADE FOR YOUR IN-BETWEEN</span>
+        </div>
+        <div class="order-story-copy">
+          <p class="eyebrow">A GOOD CUP, NO GUESSWORK</p>
+          <h2 id="order-story-title">Your pause,<br><em>to go.</em></h2>
+          <ol class="order-steps">
+            <li><span>01</span><div><h3>Pick your favourites</h3><p>Choose your drink, a little extra, or something from the bakery.</p></div></li>
+            <li><span>02</span><div><h3>Choose your pickup time</h3><p>Every order is takeaway. Pickup from the counter starts 10 minutes after you order.</p></div></li>
+            <li><span>03</span><div><h3>Place your order</h3><p>We’ll get it ready. Watch the timer, then collect it at the counter.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="concept section-pad" id="concept" aria-labelledby="concept-title">
+      <div class="section-meta"><span>03 — OUR LITTLE PHILOSOPHY</span><span>CONTRAST CREATES THE PAUSE</span></div>
+      <div class="concept-layout">
+        <div class="concept-art" aria-label="Illustration of an archway framing a quiet moment">
+          <div class="arch arch-outer"><div class="arch arch-inner"></div><span class="arch-sun"></span></div>
+          <span class="concept-art-note">A PLACE BETWEEN<br>WHERE YOU NEED TO BE</span>
+        </div>
+        <div class="concept-copy">
+          <p class="eyebrow">A SOFTER KIND OF STOP</p>
+          <h2 id="concept-title">Contrast creates<br><em>the pause.</em></h2>
+          <p class="body-copy">Between the lecture that ran long and the deadline that can wait five minutes. Between the rush outside and the quiet inside. That’s where we live.</p>
+          <p class="body-copy">Warm vanilla tones meet a little burgundy boldness. Thoughtful coffee meets a room that asks nothing of you but to stay a while.</p>
+          <a class="text-link" href="#visit">Come find your in-between <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="concept-stamp" aria-hidden="true">TAKE<br>YOUR<br>TIME</div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-meta"><span>04 — A FEELING, IN FOUR FRAMES</span><span>TAKE A LOOK AROUND</span></div>
+      <div class="gallery-heading"><h2 id="gallery-title">A room to <em>come back to.</em></h2><p>Sun on the table. Your favourite corner. One more chapter.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-photo gallery-photo-tall"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Warm, arched café interior with a quiet corner" loading="lazy"><figcaption>01 — ROOM TO LAND</figcaption></figure>
+        <figure class="gallery-photo gallery-photo-wide"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Coffee being prepared by hand on a wooden counter" loading="lazy"><figcaption>02 — MADE WITH INTENTION</figcaption></figure>
+        <figure class="gallery-photo"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Thoughtful café details and afternoon light" loading="lazy"><figcaption>03 — THE LITTLE DETAILS</figcaption></figure>
+        <figure class="gallery-photo gallery-photo-last"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A carefully crafted latte ready to enjoy" loading="lazy"><figcaption>04 — TAKE YOUR TIME</figcaption></figure>
+      </div>
+      <p class="gallery-aside">YOUR USUAL<br>IS WAITING <span aria-hidden="true">↗</span></p>
+    </section>
+
+    <section class="visit section-pad" id="visit" aria-labelledby="visit-title">
+      <div class="section-meta"><span>05 — YOUR PAUSE IS HERE</span><span>DOORS OPEN, COFFEE ON</span></div>
+      <div class="visit-layout">
+        <div class="visit-info">
+          <p class="eyebrow">COME AS YOU ARE</p>
+          <h2 id="visit-title">Meet us<br><em>in between.</em></h2>
+          <div class="visit-details">
+            <div class="detail-block"><span class="detail-label">FIND US</span><p>Jadara University<br>Irbid, Jordan</p><a href="https://maps.google.com/?q=Jadara+University+Jordan" target="_blank" rel="noreferrer" class="text-link">Get directions <span aria-hidden="true">↗</span></a></div>
+            <div class="detail-block"><span class="detail-label">WHEN WE’RE HERE</span><p>Saturday – Thursday <span>8 am – 4 pm</span></p></div>
+          </div>
+          <p class="visit-aside">STAY FOR ONE CUP.<br>OR STAY FOR THREE.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <p class="eyebrow">A NOTE, A QUESTION, A HELLO</p>
+          <h3>Drop us a line.</h3>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="What should we call you?" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="3" placeholder="We’re listening..." required></textarea>
+          <button class="button button-dark form-submit" type="submit">Send a little note <span aria-hidden="true">↗</span></button>
+          <p class="form-privacy">Just a friendly hello. No mailing lists, ever.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="footer-wordmark" href="#home">BREW<br><em>BETWEEN.</em></a><p class="footer-slogan">A Pause Worth Taking.</p><div class="footer-social"><span>FOLLOW THE SLOW</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a></div></div>
+    <div class="footer-bottom"><span>© 2026 BREW BETWEEN</span><span>MADE WITH A LITTLE MORE TIME.</span><a href="#home">BACK TO THE TOP ↑</a></div>
+  </footer>
+
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+    <button class="dialog-close order-close" type="button" aria-label="Close order">×</button>
+    <p class="eyebrow">A LITTLE SOMETHING TO LOOK FORWARD TO</p>
+    <h2 id="order-title">Your <em>order.</em></h2>
+    <p class="order-lead">Choose a pickup time at least 10 minutes from now. We’ll have it ready when you arrive.</p>
+    <div class="order-cart-view">
+      <p class="order-empty" hidden>Your order is empty. Add a favourite from the menu.</p>
+      <ul class="order-items" aria-label="Items in your order"></ul>
+      <div class="order-summary">
+        <div class="order-summary-line"><span>Subtotal</span><strong class="order-subtotal">$0.00</strong></div>
+        <div class="order-summary-line"><span>Estimated preparation</span><strong class="prep-estimate">10 min</strong></div>
+        <aside class="order-promo" hidden>
+          <p class="promo-kicker">A LITTLE SOMETHING WITH YOUR COFFEE</p>
+          <p>Make it a little sweeter. Add a brownie for JOD 1.25 with any coffee.</p>
+          <button class="promo-add" type="button">Add the brownie deal <span aria-hidden="true">+</span></button>
+        </aside>
+        <label class="pickup-label" for="pickup-time">Pickup time</label>
+        <select id="pickup-time" class="pickup-select"></select>
+        <p class="takeaway-only">TAKEAWAY ONLY · BREW BETWEEN CUP INCLUDED</p>
+        <label class="order-note-label" for="order-note">Anything else? <span>Optional note</span></label>
+        <textarea id="order-note" class="order-note" rows="2" maxlength="240" placeholder="Less sweet, extra hot, or anything we should know..."></textarea>
+        <button class="button button-dark place-order" type="button" disabled>Place order · pay in store <span aria-hidden="true">↗</span></button>
+        <p class="order-disclaimer">Demo ordering only. Your order is saved in this browser; no payment is collected.</p>
+      </div>
+    </div>
+    <div class="order-tracker" hidden>
+      <p class="tracker-success">Order placed successfully!</p>
+      <p class="tracker-status">ORDER CONFIRMED</p>
+      <p class="tracker-number"></p>
+      <p class="tracker-countdown" aria-live="polite">--:--</p>
+      <p class="tracker-copy"></p>
+      <p class="tracker-note" hidden></p>
+      <button class="button button-dark finish-order" type="button" hidden>Done</button>
+    </div>
+    <p class="order-announcement" aria-live="polite"></p>
+  </dialog>
+
+  <dialog class="success-dialog" id="success-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close confirmation">×</button>
+    <span class="dialog-star" aria-hidden="true">✳</span>
+    <p class="eyebrow">YOUR NOTE IS ON ITS WAY</p>
+    <h2 id="dialog-title">Message <em>sent!</em></h2>
+    <p>Thanks for stopping by our inbox. We’ll get back to you soon.</p>
+    <button class="button button-dark dialog-done" type="button">Lovely, thanks</button>
+  </dialog>
+  <div class="dialog-backdrop" hidden></div>
+</body>
+</html>
